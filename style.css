@@ -1,0 +1,81 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eaeff2;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#contact-info {
+    background-color: #1a365d;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#contact-info h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+#contact-info p {
+    margin: 10px 0 0;
+    font-weight: 300;
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+.resume-section {
+    padding: 30px 40px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.resume-section:last-child {
+    border-bottom: none;
+}
+
+.resume-section h2 {
+    color: #2b6cb0;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #2b6cb0;
+    padding-bottom: 8px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.resume-section h3 {
+    color: #1a202c;
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+}
+
+.resume-section p {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #4a5568;
+}
+
+.resume-section ul {
+    list-style-type: square;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.resume-section li {
+    margin-bottom: 10px;
+}
+
+.resume-section strong {
+    color: #2d3748;
+}
